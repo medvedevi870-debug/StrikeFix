@@ -1,0 +1,2 @@
+const o={flatEye:"#310042",pigment:{axis:{x1:.235,y1:.036,x2:.7,y2:.96},stops:[[0,"#ffda69"],[.148,"#ff906a"],[.302,"#ff477a"],[.42,"#f52e87"],[.55,"#c127c6"],[.66,"#8b30ef"],[.76,"#5654f2"],[.89,"#2b8afa"],[1,"#58bdff"]]}};function r(e,a,s){for(const f of["base","antenna"]){const t=e.parts[f];t.remove();e.parts[f]=s(e.defs,"linearGradient",t.id,a.axis,a.stops)}e.tunedBase=true;e.layers.style.mixBlendMode="screen"}export{o as CANDY_GLOSS,r as applyPigment};
+//# sourceMappingURL=candy-gloss.js.map
